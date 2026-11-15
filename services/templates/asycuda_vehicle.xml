@@ -1,0 +1,22 @@
+<Vehicle_documents>
+<Vehicle_document_item_number />
+<Vehicle_document_type />
+<Vehicle_document_brand />
+<Vehicle_document_model />
+<Vehicle_document_year />
+<Vehicle_document_condition />
+<Vehicle_document_steering />
+<Vehicle_document_engine_power />
+<Vehicle_document_engine_power_unit />
+<Vehicle_document_gross_vehicle_weight>
+<null />
+</Vehicle_document_gross_vehicle_weight>
+<Vehicle_document_chasis />
+<Vehicle_document_engine />
+<Vehicle_document_color />
+<Vehicle_document_fuel_type />
+<Vehicle_document_max_speed>
+<null />
+</Vehicle_document_max_speed>
+<Vehicle_document_addional_information />
+</Vehicle_documents>

@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<ASYCUDA id="">
+<Export_release>
+<Date_of_exit />
+<Time_of_exit />
+<Actual_office_of_exit_code>
+<null />
+</Actual_office_of_exit_code>
+<Actual_office_of_exit_name>
+<null />
+</Actual_office_of_exit_name>
+<Exit_reference>
+<null />
+</Exit_reference>
+<Comments>
+<null />
+</Comments>
+</Export_release>
+<Assessment_notice>
+<Item_tax_total />
+</Assessment_notice>
+<Global_taxes>
+<Global_tax_item />
+</Global_taxes>
+<Property>
+<Sad_flow />
+<Forms>
+<Number_of_the_form />
+<Total_number_of_forms />
+</Forms>
+<Nbers>
+<Number_of_loading_lists />
+<Total_number_of_items />
+<Total_number_of_packages />
+</Nbers>
+<Place_of_declaration>
+<null />
+</Place_of_declaration>
+<Date_of_declaration />
+<Selected_page />
+</Property>
+<Identification>
+<Office_segment>
+<Customs_clearance_office_code />
+<Customs_Clearance_office_name />
+</Office_segment>
+<Type>
+<Type_of_declaration />
+<Declaration_gen_procedure_code />
+<Type_of_transit_document>
+<null />
+</Type_of_transit_document>
+</Type>
+<Manifest_reference_number />
+<Registration>
+<Serial_number />
+<Number />
+<Date />
+</Registration>
+<Assessment>
+<Serial_number>
+<null />
+</Serial_number>
+<Number />
+<Date />
+</Assessment>
+<receipt>
+<Serial_number>
+<null />
+</Serial_number>
+<Number />
+<Date />
+</receipt>
+</Identification>
+<Traders>
+<Exporter>
+<Exporter_code>
+<null />
+</Exporter_code>
+<Exporter_name />
+</Exporter>
+<Consignee>
+<Consignee_code />
+<Consignee_name />
+</Consignee>
+<Financial>
+<Financial_code>
+<null />
+</Financial_code>
+<Financial_name>
+<null />
+</Financial_name>
+<Financial_representative_nationality>
+<null />
+</Financial_representative_nationality>
+<Financial_representative_identity_number>
+<null />
+</Financial_representative_identity_number>
+<Financial_representative_identity_validity />
+</Financial>
+</Traders>
+<Declarant>
+<Declarant_code />
+<Declarant_name />
+<Declarant_representative />
+<Reference>
+<Number />
+</Reference>
+</Declarant>
+<General_information>
+<Country>
+<Country_first_destination />
+<Trading_country>
+<null />
+</Trading_country>
+<Export>
+<Export_country_code />
+<Export_country_name />
+<Export_country_region>
+<null />
+</Export_country_region>
+</Export>
+<Destination>
+<Destination_country_code />
+<Destination_country_name />
+<Destination_country_region>
+<null />
+</Destination_country_region>
+</Destination>
+<Country_of_origin_name />
+</Country>
+<Value_details />
+<CAP />
+<Additional_information>
+<null />
+</Additional_information>
+<Comments_free_text>
+<null />
+</Comments_free_text>
+</General_information>
+<Transport>
+<Means_of_transport>
+<Departure_arrival_information>
+<Identity />
+<Nationality />
+</Departure_arrival_information>
+<Border_information>
+<Identity />
+<Nationality />
+<Mode />
+</Border_information>
+<Inland_mode_of_transport />
+</Means_of_transport>
+<Container_flag />
+<Delivery_terms>
+<Code />
+<Place />
+<Situation>
+<null />
+</Situation>
+</Delivery_terms>
+<Border_office>
+<Code />
+<Name />
+</Border_office>
+<Place_of_loading>
+<Code />
+<Name />
+<Country>
+<null />
+</Country>
+</Place_of_loading>
+<Location_of_goods />
+</Transport>
+<Financial>
+<Financial_transaction>
+<code1 />
+<code2 />
+</Financial_transaction>
+<Bank>
+<Code>
+<null />
+</Code>
+<Name>
+<null />
+</Name>
+<Branch>
+<null />
+</Branch>
+<Reference>
+<null />
+</Reference>
+</Bank>
+<Terms>
+<Code>
+<null />
+</Code>
+<Description>
+<null />
+</Description>
+</Terms>
+<Total_invoice />
+<Deffered_payment_reference>
+<null />
+</Deffered_payment_reference>
+<Amounts>
+<Total_manual_taxes />
+<Global_taxes />
+<Totals_taxes />
+</Amounts>
+<Guarantee>
+<Name>
+<null />
+</Name>
+<Amount />
+<Date />
+<Excluded_country>
+<Code>
+<null />
+</Code>
+<Name>
+<null />
+</Name>
+</Excluded_country>
+</Guarantee>
+</Financial>
+<Warehouse>
+<Identification>
+<null />
+</Identification>
+<Delay />
+</Warehouse>
+<Transit>
+<Principal>
+<Code>
+<null />
+</Code>
+<Name>
+<null />
+</Name>
+<Representative>
+<null />
+</Representative>
+</Principal>
+<Signature>
+<Place>
+<null />
+</Place>
+<Date />
+</Signature>
+<Destination>
+<Office>
+<null />
+</Office>
+<Country>
+<null />
+</Country>
+</Destination>
+<Seals>
+<Number />
+<Identity>
+<null />
+</Identity>
+</Seals>
+<Result_of_control>
+<null />
+</Result_of_control>
+<Time_limit />
+<Officer_name>
+<null />
+</Officer_name>
+</Transit>
+<Valuation>
+<Calculation_working_mode />
+<Weight>
+<Gross_weight />
+</Weight>
+<Total_cost />
+<Total_CIF />
+<Gs_Invoice>
+<Amount_national_currency />
+<Amount_foreign_currency />
+<Currency_code />
+<Currency_name>
+<null />
+</Currency_name>
+<Currency_rate />
+</Gs_Invoice>
+<Gs_external_freight>
+<Amount_national_currency />
+<Amount_foreign_currency />
+<Currency_code>
+<null />
+</Currency_code>
+<Currency_name />
+<Currency_rate />
+</Gs_external_freight>
+<Gs_internal_freight>
+<Amount_national_currency />
+<Amount_foreign_currency />
+<Currency_code>
+<null />
+</Currency_code>
+<Currency_name />
+<Currency_rate />
+</Gs_internal_freight>
+<Gs_insurance>
+<Amount_national_currency />
+<Amount_foreign_currency />
+<Currency_code>
+<null />
+</Currency_code>
+<Currency_name />
+<Currency_rate />
+</Gs_insurance>
+<Gs_other_cost>
+<Amount_national_currency />
+<Amount_foreign_currency />
+<Currency_code>
+<null />
+</Currency_code>
+<Currency_name />
+<Currency_rate />
+</Gs_other_cost>
+<Gs_deduction>
+<Amount_national_currency />
+<Amount_foreign_currency />
+<Currency_code>
+<null />
+</Currency_code>
+<Currency_name />
+<Currency_rate />
+</Gs_deduction>
+<Total>
+<Total_invoice />
+<Total_weight />
+</Total>
+</Valuation>
+</ASYCUDA>

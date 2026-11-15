@@ -1,0 +1,11 @@
+<Container>
+<Item_Number />
+<Container_identity />
+<Container_type />
+<Empty_full_indicator />
+<Gross_weight />
+<Goods_description />
+<Packages_type />
+<Packages_number />
+<Packages_weight />
+</Container>
