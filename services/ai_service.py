@@ -19,7 +19,26 @@ import pytesseract
 logger = logging.getLogger("uvicorn.error")
 
 load_dotenv()
-client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
+if not GEMINI_API_KEY:
+    logger.warning(
+        "GEMINI_API_KEY is not set. AI document extraction will fail. "
+        "Set it in the environment (Render dashboard) or in .env locally."
+    )
+
+_client: "genai.Client | None" = None
+
+
+def get_client() -> "genai.Client":
+    global _client
+    if _client is None:
+        api_key = GEMINI_API_KEY or os.getenv("GEMINI_API_KEY")
+        if not api_key:
+            raise RuntimeError(
+                "GEMINI_API_KEY is not configured on the server."
+            )
+        _client = genai.Client(api_key=api_key)
+    return _client
 
 MODEL_CANDIDATES = [
     "gemini-3.5-flash",
@@ -217,7 +236,7 @@ async def _generate_content(contents, schema):
         for attempt in range(1, MODEL_MAX_ATTEMPTS + 1):
             try:
                 response = await asyncio.wait_for(
-                    client.aio.models.generate_content(
+                    get_client().aio.models.generate_content(
                         model=model,
                         contents=contents ,
                         config=types.GenerateContentConfig(
